@@ -1,5 +1,5 @@
-// script.js
-// Function to toggle dark/light mode
+
+// Function to change between dark/light mode
 function toggleTheme() {
     const body = document.body;
     const button = document.getElementById('theme-toggle');
